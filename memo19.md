@@ -30,7 +30,7 @@ tags:
   - cost-optimization
 ---
 
-# Local AI Coding Workflow — Master.dev Course Adoption
+# Memo 19: Local AI Coding Workflow — Master.dev Course Adoption
 
 ## 1. Executive Summary
 
