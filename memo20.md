@@ -30,7 +30,7 @@ tags:
   - assemblies
 ---
 
-# Memo — Cortecs as a European Cloud Inference Gateway
+# Memo 20: Cortecs as a European Cloud Inference Gateway
 
 ## 1. Executive Summary
 
