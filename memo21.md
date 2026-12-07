@@ -22,7 +22,7 @@ tags:
   - open-engineering
 ---
 
-# Amazon Ergo Integration with Local LLMs Management
+# Memo 21: Amazon Ergo Integration with Local LLMs Management
 
 ## 1. Executive Summary
 
